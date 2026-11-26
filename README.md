@@ -1,138 +1,188 @@
-🚀 Yosh Ijodkor — Personal Portfolio
+<div align="center">
 
-<p align="center">
-<strong>A creative mind. A passionate learner. A developer in progress.</strong>
-</p>
+# 🚀 Yosh Ijodkor — Personal Portfolio
 
-<p align="center">
-A modern, interactive, and fully responsive personal portfolio built to showcase my projects, technical skills, learning journey, and creative ideas.
-</p>
+**A creative mind. A passionate learner. A developer in progress.**
 
-<p align="center">
-<a href="https://celebrated-centaur-421304.netlify.app">🌐 Live Demo</a> •
-<a href="https://github.com/jamilabobokalonova401-dot">💻 GitHub</a>
-</p>
+A modern, interactive, and fully responsive personal portfolio built to showcase projects, technical skills, learning journey, and creative ideas.
 
-✨ About The Project
+<br />
 
-Yosh Ijodkor is my personal portfolio website — a place where I share my programming journey, showcase the things I build, document what I learn, and express my creativity through technology.
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Site-6366f1?style=for-the-badge)](https://celebrated-centaur-421304.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-jamilabobokalonova401--dot-181717?style=for-the-badge&logo=github)](https://github.com/jamilabobokalonova401-dot)
 
-Designed with a sleek dark aesthetic, smooth interactions, and a modern user experience, this portfolio represents not only my current abilities but also my ambition to become a better developer every day.
+<br />
 
-🌟 Key Features
-🏠 Home Page (/) — An engaging hero section with an animated typewriter effect, personal introduction, interests, skills overview, featured projects, and recent blog posts.
-💻 Projects (/projects) — An interactive project gallery with technology-based filtering and detailed project information.
-🎯 My Journey (/yol) — A visual timeline featuring educational milestones, programming courses, olympiads, achievements, and technical skill progress.
-📝 Blog (/blog) — Markdown-powered articles, programming notes, tutorials, and thoughts about technology and creative development.
-📬 Contact (/contact) — A functional contact form powered by Netlify Forms, making it easy to get in touch.
-📱 Responsive Design — Optimized layouts for desktop, tablet, and mobile devices.
-🌙 Modern Dark UI — Elegant gradients, carefully selected colors, and a consistent visual identity.
-⚡ Performance Focused — Built with modern frontend technologies for a fast and smooth experience.
-🛠️ Tech Stack
-Technology	Purpose
-TypeScript	Type-safe development
-React	Component-based UI
-TanStack Start	Full-stack React framework
-Tailwind CSS	Modern utility-first styling
-Vite	Fast development and build tooling
-Netlify	Hosting and deployment
-Markdown	Blog content management
-Content Collections	Structured content management
-📂 Project Structure
-text
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TanStack](https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
+
+</div>
+
+---
+
+## 📖 Project Overview
+
+**Yosh Ijodkor** is my personal portfolio website — a place where I share my programming journey, showcase the things I build, document what I learn, and express my creativity through technology.
+
+It features a sleek dark aesthetic, smooth interactions, and a modern user experience. The content (blog posts, projects, education milestones) is written in Markdown and managed with Content Collections, so adding new material never requires touching the UI code.
+
+### 🎯 Project Goals
+
+- Showcase my programming projects and practical experience
+- Document my learning process and personal growth
+- Share useful knowledge through blog articles
+- Build a professional online presence
+- Experiment with modern web technologies and UI/UX design
+
+---
+
+## ✨ Features
+
+| Page | Route | Description |
+| ---- | ----- | ----------- |
+| 🏠 **Home** | `/` | Hero section with an animated typewriter effect, personal introduction, interests, skills overview, featured projects, and recent blog posts |
+| 💻 **Projects** | `/projects` | Interactive project gallery with technology-based filtering and detailed project information |
+| 🎯 **My Journey** | `/yol` | Visual timeline of educational milestones, programming courses, olympiads, achievements, and skill progress |
+| 📝 **Blog** | `/blog` | Markdown-powered articles, programming notes, tutorials, and thoughts about technology |
+| 📬 **Contact** | `/contact` | Working contact form powered by Netlify Forms |
+
+**Highlights**
+
+- 📱 **Responsive design** — optimized for desktop, tablet, and mobile
+- 🌙 **Modern dark UI** — gradients, a consistent color palette, and a clear visual identity
+- ⚡ **Performance focused** — built on Vite and modern frontend tooling
+- 🗂️ **Structured content** — blog posts, projects, and education entries managed as typed collections
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+| ---------- | ------- |
+| ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) | Type-safe development |
+| ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) | Component-based UI |
+| ![TanStack](https://img.shields.io/badge/-TanStack_Start-FF4154?logo=reactquery&logoColor=white) | Full-stack React framework |
+| ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) | Utility-first styling |
+| ![Vite](https://img.shields.io/badge/-Vite-646CFF?logo=vite&logoColor=white) | Development server and build tooling |
+| ![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?logo=netlify&logoColor=white) | Hosting, deployment, and form handling |
+| ![Markdown](https://img.shields.io/badge/-Markdown-000000?logo=markdown&logoColor=white) | Blog content authoring |
+| **Content Collections** | Structured, typed content management |
+
+---
+
+## 📂 Project Structure
+
+```text
+salom-Ai-Ai/
 ├── content/
-│   ├── blog/              # Blog articles and programming notes
-│   ├── education/         # Educational milestones and achievements
-│   └── projects/          # Portfolio project information
+│   ├── blog/                  # Blog articles and programming notes
+│   ├── education/             # Educational milestones and achievements
+│   └── projects/              # Portfolio project information
 │
-├── public/                # Static assets, images, and icons
+├── public/                    # Static assets, images, and icons
 │
 ├── src/
-│   └── lib/               # Profile data and application configuration
+│   └── lib/                   # Profile data and application configuration
 │
-├── content-collections.ts # Content collection configuration
-├── netlify.toml           # Netlify deployment configuration
-├── package.json           # Dependencies and scripts
-└── vite.config.ts         # Vite configuration
+├── content-collections.ts     # Content collections configuration
+├── netlify.toml               # Netlify deployment configuration
+├── package.json               # Dependencies and scripts
+├── pnpm-lock.yaml             # Locked dependency versions
+├── tsconfig.json              # TypeScript configuration
+└── vite.config.ts             # Vite configuration
+```
 
-🚀 Getting Started
+---
 
-Want to explore the project locally? Follow these steps.
+## 🚀 Installation & Getting Started
 
-1. Clone the Repository
-bash
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (LTS version recommended)
+- [pnpm](https://pnpm.io/) package manager
+- *(Optional)* [Netlify CLI](https://docs.netlify.com/cli/get-started/) for running Netlify features locally
+
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/jamilabobokalonova401-dot/salom-Ai-Ai.git
-
 cd salom-Ai-Ai
+```
 
-2. Install Dependencies
-bash
+### 2. Install dependencies
+
+```bash
 pnpm install
+```
 
-3. Start Development Server
+### 3. Start the development server
 
-Using Netlify CLI:
+Using the Vite dev server:
 
-bash
-netlify dev
-
-
-Or start the Vite development server directly:
-
-bash
+```bash
 pnpm dev
+```
 
-4. Open in Your Browser
+Or with Netlify CLI (includes Netlify Forms support):
 
-Visit the local URL displayed in your terminal to explore the portfolio.
+```bash
+netlify dev
+```
 
-📸 Screenshots
+### 4. Open in your browser
 
-Here are some previews of the portfolio.
+Visit the local URL shown in your terminal to explore the portfolio.
 
-Add your actual screenshots to the public directory and update the image paths below.
-Home Page	Projects Page
-!Home Page	!Projects Page
-My Journey	Blog
-!My Journey	!Blog
-🎯 Project Goals
+---
 
-This portfolio was created with several goals in mind:
+## 📸 Screenshots
 
-Showcase my programming projects and practical experience.
-Document my learning process and personal development.
-Share useful knowledge through blog articles.
-Build a professional online presence.
-Experiment with modern web technologies and UI/UX design.
-Connect with other developers and creative people.
-🔮 Future Improvements
-Add more interactive animations.
-Expand the project showcase.
-Publish more technical blog articles.
-Improve accessibility and SEO.
-Add more detailed project pages.
-Introduce additional languages.
-👨‍💻 About Me
+> Add your screenshots to the `public/screenshots/` folder and update the paths below.
 
-Ahliddin — Yosh Ijodkor
+| Home Page | Projects Page |
+| :-------: | :-----------: |
+| ![Home Page](public/screenshots/home.png) | ![Projects Page](public/screenshots/projects.png) |
 
-I'm a young developer passionate about programming, technology, creativity, and continuous learning.
+| My Journey | Blog |
+| :--------: | :--: |
+| ![My Journey](public/screenshots/journey.png) | ![Blog](public/screenshots/blog.png) |
 
-I believe that every great project starts with curiosity, every skill develops through practice, and every challenge is an opportunity to grow.
+---
 
-I'm constantly exploring new technologies, building projects, and turning ideas into reality.
+## 🔮 Future Improvements
 
-My philosophy:
+- [ ] Add more interactive animations
+- [ ] Expand the project showcase
+- [ ] Publish more technical blog articles
+- [ ] Improve accessibility and SEO
+- [ ] Add more detailed project pages
+- [ ] Introduce additional languages
 
-Dream big. Learn continuously. Build boldly. Never stop creating.
-🌐 Connect With Me
-🌍 Portfolio: https://celebrated-centaur-421304.netlify.app
-💻 GitHub: https://github.com/jamilabobokalonova401-dot
+---
 
-<p align="center">
-<strong>⭐ If you like this project, consider giving it a star!</strong>
-</p>
+## 👨‍💻 Author
 
-<p align="center">
-Made with ❤️, creativity, and lots of curiosity by <strong>Yosh Ijodkor</strong>.
-</p>
+**Ahliddin — Yosh Ijodkor**
+
+I'm a young developer passionate about programming, technology, creativity, and continuous learning. I believe every great project starts with curiosity, every skill develops through practice, and every challenge is an opportunity to grow.
+
+> *Dream big. Learn continuously. Build boldly. Never stop creating.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge&logo=netlify&logoColor=white)](https://celebrated-centaur-421304.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/jamilabobokalonova401-dot)
+
+---
+
+<div align="center">
+
+**⭐ If you like this project, consider giving it a star!**
+
+Made with ❤️, creativity, and lots of curiosity by **Yosh Ijodkor**.
+
+</div>
